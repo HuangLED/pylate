@@ -1,6 +1,6 @@
 <div align="center">
   <h1>PyLate</h1>
-  <p>Flexible Training and Retrieval for Late Interaction Models</p>
+  <p>Flexible 2 Training and Retrieval for Late Interaction Models</p>
 </div>
 
 <p align="center"><img width=500 src="docs/img/logo.png"/></p>
